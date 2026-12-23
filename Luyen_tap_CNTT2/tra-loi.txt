@@ -1,0 +1,14 @@
+Họ tên: Nguyễn Hoàng Trí Nhân
+Mã sinh viên:
+Lớp: CNTT2
+Mã đề A
+
+Câu 1
+- Trình duyệt yêu cầu /style.css nhưng tệp nằm trong thư mục css nên trả về 404 vì không tìm thấy nên không có màu.
+- Sửa: <link rel="stylesheet" href="css/style.css">
+- Sửa màu trong Elements rồi tải lại thì màu mất, vì chỉ sửa tạm trên trình duyệt. Muốn lưu lâu dài phải sửa trong css/style.css.
+Câu 2
+Câu 3
+- A màu teal vì bộ chọn lớp .note ưu tiên hơn bộ chọn phần tử p.
+- B màu purple vì chỉ khớp quy tắc p.
+- Thêm ở cuối tệp: .note { color: navy; }
